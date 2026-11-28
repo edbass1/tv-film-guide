@@ -1,12 +1,12 @@
 {
- "generato": "2026-11-28T08:40+01:00",
- "durata_secondi": 386,
+ "generato": "2026-11-28T20:57+01:00",
+ "durata_secondi": 283,
  "conteggi_per_giorno": [
   {
    "giorno": "2026-11-28",
-   "film": 247,
-   "documentari": 88,
-   "film_spagna": 85,
+   "film": 216,
+   "documentari": 87,
+   "film_spagna": 54,
    "film_prima_serata": 50,
    "doc_prima_serata": 8
   },
@@ -28,51 +28,50 @@
   },
   {
    "giorno": "2026-12-01",
-   "film": 5,
-   "documentari": 16,
+   "film": 13,
+   "documentari": 41,
    "film_spagna": 2,
-   "film_prima_serata": 0,
-   "doc_prima_serata": 2
+   "film_prima_serata": 4,
+   "doc_prima_serata": 9
   }
  ],
  "filtri": {
   "programmi": {
    "canale escluso (blocked_channels)": 0,
-   "totale": 6323,
-   "non film/doc": 4245,
-   "bambini": 687,
-   "doc natura/lifestyle (descrizione)": 25,
-   "doc troppo breve": 134,
-   "tenuti film": 689,
-   "tenuti doc": 278,
-   "episodio serie poliziesca": 5,
-   "doc parola esclusa": 70,
-   "doc categoria esclusa": 16,
+   "totale": 6643,
+   "non film/doc": 4539,
+   "bambini": 684,
+   "doc natura/lifestyle (descrizione)": 31,
+   "doc troppo breve": 153,
+   "tenuti film": 663,
+   "tenuti doc": 304,
+   "episodio serie poliziesca": 7,
+   "doc parola esclusa": 74,
+   "doc categoria esclusa": 17,
    "titolo escluso (blocked_title_keywords)": 1,
-   "film troppo breve": 154,
+   "film troppo breve": 152,
    "doc Mediaset (non Focus)": 5,
-   "doc reality (IMDb)": 13,
-   "bambini (IMDb)": 1
+   "doc reality (IMDb)": 13
   }
  },
  "copertura": {
-  "film_con_imdb": "556/637",
-  "film_epg_con_imdb": "376/434",
-  "film_spagna_con_imdb": "180/203",
-  "doc_con_imdb": "41/251",
-  "film_doppio_audio": "216/637",
-  "doc_doppio_audio": "152/251",
-  "film_titolo_it_ufficiale(non it)": "259/479",
-  "titoli_de_fr_es_in_italiano": "436/485",
-  "titoli_de_fr_es_traduzione_automatica": "262/485",
+  "film_con_imdb": "531/614",
+  "film_epg_con_imdb": "380/442",
+  "film_spagna_con_imdb": "151/172",
+  "doc_con_imdb": "47/275",
+  "film_doppio_audio": "217/614",
+  "doc_doppio_audio": "174/275",
+  "film_titolo_it_ufficiale(non it)": "242/456",
+  "titoli_de_fr_es_in_italiano": "441/484",
+  "titoli_de_fr_es_traduzione_automatica": "284/484",
   "descrizioni_non_italiane_tradotte": "695/695",
-  "descrizioni_uk_tradotte": "212/212"
+  "descrizioni_uk_tradotte": "213/213"
  },
  "traduzioni": {
-  "nuove": 175,
+  "nuove": 37,
   "rimandate": 0,
   "errore": null,
-  "in_cache": 11450
+  "in_cache": 11487
  },
  "epg_ultimo_inizio": "2026-12-02T04:48:00+01:00"
 }
