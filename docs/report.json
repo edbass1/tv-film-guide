@@ -1,77 +1,77 @@
 {
- "generato": "2026-12-12T23:00+01:00",
- "durata_secondi": 252,
+ "generato": "2026-12-13T14:18+01:00",
+ "durata_secondi": 219,
  "conteggi_per_giorno": [
   {
-   "giorno": "2026-12-12",
-   "film": 231,
-   "documentari": 65,
-   "film_spagna": 42,
-   "film_prima_serata": 53,
-   "doc_prima_serata": 11
-  },
-  {
    "giorno": "2026-12-13",
-   "film": 247,
-   "documentari": 79,
-   "film_spagna": 71,
+   "film": 241,
+   "documentari": 80,
+   "film_spagna": 64,
    "film_prima_serata": 49,
-   "doc_prima_serata": 7
+   "doc_prima_serata": 8
   },
   {
    "giorno": "2026-12-14",
-   "film": 178,
-   "documentari": 61,
+   "film": 190,
+   "documentari": 69,
    "film_spagna": 56,
    "film_prima_serata": 36,
-   "doc_prima_serata": 10
+   "doc_prima_serata": 11
   },
   {
    "giorno": "2026-12-15",
-   "film": 16,
-   "documentari": 45,
-   "film_spagna": 2,
-   "film_prima_serata": 6,
-   "doc_prima_serata": 9
+   "film": 155,
+   "documentari": 68,
+   "film_spagna": 28,
+   "film_prima_serata": 33,
+   "doc_prima_serata": 10
+  },
+  {
+   "giorno": "2026-12-16",
+   "film": 4,
+   "documentari": 18,
+   "film_spagna": 0,
+   "film_prima_serata": 1,
+   "doc_prima_serata": 3
   }
  ],
  "filtri": {
   "programmi": {
    "canale escluso (blocked_channels)": 0,
-   "totale": 6590,
-   "non film/doc": 4492,
-   "bambini": 658,
-   "doc troppo breve": 127,
-   "tenuti film": 716,
-   "doc natura/lifestyle (descrizione)": 27,
+   "totale": 6255,
+   "doc natura/lifestyle (descrizione)": 26,
+   "bambini": 563,
+   "non film/doc": 4354,
    "titolo escluso (blocked_title_keywords)": 5,
-   "tenuti doc": 280,
-   "doc categoria esclusa": 29,
-   "doc parola esclusa": 63,
-   "episodio serie poliziesca": 5,
-   "film troppo breve": 169,
-   "doc Mediaset (non Focus)": 3,
-   "doc reality (IMDb)": 16
+   "tenuti film": 638,
+   "tenuti doc": 266,
+   "doc categoria esclusa": 35,
+   "doc troppo breve": 120,
+   "doc parola esclusa": 64,
+   "episodio serie poliziesca": 3,
+   "film troppo breve": 165,
+   "doc Mediaset (non Focus)": 2,
+   "doc reality (IMDb)": 14
   }
  },
  "copertura": {
-  "film_con_imdb": "581/672",
-  "film_epg_con_imdb": "422/501",
-  "film_spagna_con_imdb": "159/171",
-  "doc_con_imdb": "42/250",
-  "film_doppio_audio": "229/672",
-  "doc_doppio_audio": "164/250",
-  "film_titolo_it_ufficiale(non it)": "253/482",
-  "titoli_de_fr_es_in_italiano": "417/478",
-  "titoli_de_fr_es_traduzione_automatica": "250/478",
-  "descrizioni_non_italiane_tradotte": "712/712",
-  "descrizioni_uk_tradotte": "234/234"
+  "film_con_imdb": "510/590",
+  "film_epg_con_imdb": "381/442",
+  "film_spagna_con_imdb": "129/148",
+  "doc_con_imdb": "34/235",
+  "film_doppio_audio": "184/590",
+  "doc_doppio_audio": "142/235",
+  "film_titolo_it_ufficiale(non it)": "214/412",
+  "titoli_de_fr_es_in_italiano": "350/403",
+  "titoli_de_fr_es_traduzione_automatica": "218/403",
+  "descrizioni_non_italiane_tradotte": "622/622",
+  "descrizioni_uk_tradotte": "223/223"
  },
  "traduzioni": {
-  "nuove": 56,
+  "nuove": 90,
   "rimandate": 0,
   "errore": null,
-  "in_cache": 14029
+  "in_cache": 14119
  },
- "epg_ultimo_inizio": "2026-12-16T04:47:00+01:00"
+ "epg_ultimo_inizio": "2026-12-17T04:49:00+01:00"
 }
