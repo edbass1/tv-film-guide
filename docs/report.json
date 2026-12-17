@@ -1,21 +1,21 @@
 {
- "generato": "2026-12-17T06:44+01:00",
- "durata_secondi": 288,
+ "generato": "2026-12-17T13:54+01:00",
+ "durata_secondi": 245,
  "conteggi_per_giorno": [
   {
    "giorno": "2026-12-17",
-   "film": 181,
+   "film": 176,
    "documentari": 64,
-   "film_spagna": 46,
+   "film_spagna": 41,
    "film_prima_serata": 36,
    "doc_prima_serata": 7
   },
   {
    "giorno": "2026-12-18",
-   "film": 201,
+   "film": 199,
    "documentari": 69,
    "film_spagna": 50,
-   "film_prima_serata": 47,
+   "film_prima_serata": 45,
    "doc_prima_serata": 5
   },
   {
@@ -38,11 +38,11 @@
  "filtri": {
   "programmi": {
    "canale escluso (blocked_channels)": 0,
-   "totale": 6280,
+   "totale": 6275,
    "non film/doc": 4322,
    "tenuti doc": 236,
    "episodio serie poliziesca": 3,
-   "tenuti film": 672,
+   "tenuti film": 667,
    "bambini": 624,
    "doc parola esclusa": 53,
    "doc troppo breve": 127,
@@ -56,20 +56,20 @@
   }
  },
  "copertura": {
-  "film_con_imdb": "527/614",
-  "film_epg_con_imdb": "401/467",
-  "film_spagna_con_imdb": "126/147",
+  "film_con_imdb": "522/607",
+  "film_epg_con_imdb": "401/465",
+  "film_spagna_con_imdb": "121/142",
   "doc_con_imdb": "22/211",
-  "film_doppio_audio": "191/614",
+  "film_doppio_audio": "189/607",
   "doc_doppio_audio": "127/211",
-  "film_titolo_it_ufficiale(non it)": "236/443",
-  "titoli_de_fr_es_in_italiano": "334/409",
-  "titoli_de_fr_es_traduzione_automatica": "197/409",
-  "descrizioni_non_italiane_tradotte": "516/631",
+  "film_titolo_it_ufficiale(non it)": "232/436",
+  "titoli_de_fr_es_in_italiano": "327/402",
+  "titoli_de_fr_es_traduzione_automatica": "194/402",
+  "descrizioni_non_italiane_tradotte": "509/624",
   "descrizioni_uk_tradotte": "181/221"
  },
  "traduzioni": {
-  "nuove": 43,
+  "nuove": 0,
   "rimandate": 157,
   "errore": "es: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trust",
   "in_cache": 14649
