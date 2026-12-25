@@ -1,12 +1,12 @@
 {
- "generato": "2026-12-25T06:53+01:00",
- "durata_secondi": 200,
+ "generato": "2026-12-25T14:37+01:00",
+ "durata_secondi": 141,
  "conteggi_per_giorno": [
   {
    "giorno": "2026-12-25",
-   "film": 311,
-   "documentari": 58,
-   "film_spagna": 97,
+   "film": 301,
+   "documentari": 57,
+   "film_spagna": 86,
    "film_prima_serata": 63,
    "doc_prima_serata": 3
   },
@@ -38,12 +38,12 @@
  "filtri": {
   "programmi": {
    "canale escluso (blocked_channels)": 0,
-   "totale": 6021,
-   "tenuti film": 1069,
+   "totale": 6002,
+   "tenuti film": 1057,
    "non film/doc": 3523,
-   "bambini": 841,
+   "bambini": 835,
    "titolo escluso (blocked_title_keywords)": 4,
-   "tenuti doc": 220,
+   "tenuti doc": 219,
    "doc natura/lifestyle (descrizione)": 21,
    "doc troppo breve": 84,
    "episodio serie poliziesca": 4,
@@ -56,21 +56,21 @@
   }
  },
  "copertura": {
-  "film_con_imdb": "874/975",
-  "film_epg_con_imdb": "611/683",
-  "film_spagna_con_imdb": "263/292",
-  "doc_con_imdb": "25/206",
-  "film_doppio_audio": "338/975",
-  "doc_doppio_audio": "124/206",
-  "film_titolo_it_ufficiale(non it)": "403/692",
-  "titoli_de_fr_es_in_italiano": "435/625",
-  "titoli_de_fr_es_traduzione_automatica": "158/625",
-  "descrizioni_non_italiane_tradotte": "392/869",
-  "descrizioni_uk_tradotte": "107/245"
+  "film_con_imdb": "864/965",
+  "film_epg_con_imdb": "612/684",
+  "film_spagna_con_imdb": "252/281",
+  "doc_con_imdb": "24/205",
+  "film_doppio_audio": "338/965",
+  "doc_doppio_audio": "124/205",
+  "film_titolo_it_ufficiale(non it)": "395/682",
+  "titoli_de_fr_es_in_italiano": "426/613",
+  "titoli_de_fr_es_traduzione_automatica": "158/613",
+  "descrizioni_non_italiane_tradotte": "386/858",
+  "descrizioni_uk_tradotte": "107/246"
  },
  "traduzioni": {
-  "nuove": 53,
-  "rimandate": 644,
+  "nuove": 0,
+  "rimandate": 637,
   "errore": "es: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trust",
   "in_cache": 15039
  },
