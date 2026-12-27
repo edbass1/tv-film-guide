@@ -1,12 +1,12 @@
 {
- "generato": "2026-12-27T06:36+01:00",
- "durata_secondi": 298,
+ "generato": "2026-12-27T14:05+01:00",
+ "durata_secondi": 239,
  "conteggi_per_giorno": [
   {
    "giorno": "2026-12-27",
-   "film": 325,
+   "film": 319,
    "documentari": 66,
-   "film_spagna": 84,
+   "film_spagna": 78,
    "film_prima_serata": 53,
    "doc_prima_serata": 3
   },
@@ -20,52 +20,60 @@
   },
   {
    "giorno": "2026-12-29",
-   "film": 220,
-   "documentari": 47,
+   "film": 222,
+   "documentari": 50,
    "film_spagna": 25,
    "film_prima_serata": 45,
+   "doc_prima_serata": 5
+  },
+  {
+   "giorno": "2026-12-30",
+   "film": 7,
+   "documentari": 23,
+   "film_spagna": 1,
+   "film_prima_serata": 0,
    "doc_prima_serata": 5
   }
  ],
  "filtri": {
   "programmi": {
    "canale escluso (blocked_channels)": 0,
-   "totale": 5716,
-   "non film/doc": 3684,
-   "tenuti film": 870,
-   "tenuti doc": 200,
-   "bambini": 602,
-   "titolo escluso (blocked_title_keywords)": 9,
-   "doc parola esclusa": 50,
-   "episodio serie poliziesca": 7,
-   "doc troppo breve": 66,
+   "totale": 6021,
+   "non film/doc": 3802,
+   "tenuti film": 872,
+   "tenuti doc": 228,
+   "bambini": 730,
+   "titolo escluso (blocked_title_keywords)": 14,
+   "doc parola esclusa": 55,
+   "episodio serie poliziesca": 8,
+   "doc troppo breve": 77,
    "doc categoria esclusa": 19,
-   "doc natura/lifestyle (descrizione)": 24,
-   "film troppo breve": 174,
+   "doc natura/lifestyle (descrizione)": 26,
+   "film troppo breve": 178,
    "erotici": 1,
-   "doc reality (IMDb)": 6,
+   "doc reality (IMDb)": 7,
    "bambini (IMDb)": 3,
    "doc Mediaset (non Focus)": 1
   }
  },
  "copertura": {
-  "film_con_imdb": "706/813",
-  "film_epg_con_imdb": "559/636",
-  "film_spagna_con_imdb": "147/177",
-  "doc_con_imdb": "24/177",
-  "film_doppio_audio": "300/813",
-  "doc_doppio_audio": "108/177",
-  "film_titolo_it_ufficiale(non it)": "309/556",
-  "titoli_de_fr_es_in_italiano": "306/473",
-  "titoli_de_fr_es_traduzione_automatica": "107/473",
-  "descrizioni_non_italiane_tradotte": "303/710",
+  "film_con_imdb": "706/816",
+  "film_epg_con_imdb": "564/644",
+  "film_spagna_con_imdb": "142/172",
+  "doc_con_imdb": "28/203",
+  "film_doppio_audio": "308/816",
+  "doc_doppio_audio": "127/203",
+  "film_titolo_it_ufficiale(non it)": "309/558",
+  "titoli_de_fr_es_in_italiano": "327/501",
+  "titoli_de_fr_es_traduzione_automatica": "128/501",
+  "descrizioni_non_italiane_tradotte": "332/738",
   "descrizioni_uk_tradotte": "113/243"
  },
  "traduzioni": {
-  "nuove": 8,
-  "rimandate": 561,
+  "nuove": 35,
+  "rimandate": 555,
   "errore": "es: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trust",
-  "in_cache": 15094
+  "in_cache": 15129
  },
- "epg_ultimo_inizio": "2026-12-30T04:20:00+00:00"
+ "epg_ultimo_inizio": "2026-12-31T04:53:00+01:00"
 }
