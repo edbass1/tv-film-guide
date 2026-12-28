@@ -1,79 +1,78 @@
 {
- "generato": "2026-12-27T23:10+01:00",
- "durata_secondi": 222,
+ "generato": "2026-12-28T07:13+01:00",
+ "durata_secondi": 216,
  "conteggi_per_giorno": [
   {
-   "giorno": "2026-12-27",
-   "film": 273,
-   "documentari": 66,
-   "film_spagna": 31,
-   "film_prima_serata": 48,
-   "doc_prima_serata": 3
-  },
-  {
    "giorno": "2026-12-28",
-   "film": 268,
+   "film": 266,
    "documentari": 64,
-   "film_spagna": 68,
+   "film_spagna": 67,
    "film_prima_serata": 51,
    "doc_prima_serata": 5
   },
   {
    "giorno": "2026-12-29",
-   "film": 222,
-   "documentari": 50,
-   "film_spagna": 25,
+   "film": 236,
+   "documentari": 52,
+   "film_spagna": 26,
    "film_prima_serata": 45,
    "doc_prima_serata": 5
   },
   {
    "giorno": "2026-12-30",
-   "film": 33,
-   "documentari": 38,
-   "film_spagna": 1,
-   "film_prima_serata": 5,
-   "doc_prima_serata": 7
+   "film": 207,
+   "documentari": 55,
+   "film_spagna": 25,
+   "film_prima_serata": 43,
+   "doc_prima_serata": 9
+  },
+  {
+   "giorno": "2026-12-31",
+   "film": 8,
+   "documentari": 13,
+   "film_spagna": 2,
+   "film_prima_serata": 0,
+   "doc_prima_serata": 1
   }
  ],
  "filtri": {
   "programmi": {
    "canale escluso (blocked_channels)": 0,
-   "totale": 6284,
-   "non film/doc": 4047,
-   "tenuti film": 853,
-   "tenuti doc": 245,
-   "bambini": 728,
-   "titolo escluso (blocked_title_keywords)": 14,
-   "doc parola esclusa": 54,
-   "episodio serie poliziesca": 10,
-   "doc troppo breve": 87,
-   "doc categoria esclusa": 26,
+   "totale": 6044,
+   "non film/doc": 3882,
+   "tenuti film": 780,
+   "doc parola esclusa": 53,
+   "titolo escluso (blocked_title_keywords)": 12,
+   "episodio serie poliziesca": 9,
+   "tenuti doc": 210,
+   "bambini": 780,
+   "doc troppo breve": 73,
+   "doc categoria esclusa": 24,
    "doc natura/lifestyle (descrizione)": 26,
-   "film troppo breve": 182,
    "erotici": 1,
-   "doc reality (IMDb)": 7,
-   "bambini (IMDb)": 3,
-   "doc Mediaset (non Focus)": 1
+   "film troppo breve": 182,
+   "doc reality (IMDb)": 10,
+   "bambini (IMDb)": 2
   }
  },
  "copertura": {
-  "film_con_imdb": "685/796",
-  "film_epg_con_imdb": "584/671",
-  "film_spagna_con_imdb": "101/125",
-  "doc_con_imdb": "31/218",
-  "film_doppio_audio": "314/796",
-  "doc_doppio_audio": "142/218",
-  "film_titolo_it_ufficiale(non it)": "290/537",
-  "titoli_de_fr_es_in_italiano": "301/486",
-  "titoli_de_fr_es_traduzione_automatica": "126/486",
-  "descrizioni_non_italiane_tradotte": "315/730",
-  "descrizioni_uk_tradotte": "113/249"
+  "film_con_imdb": "607/717",
+  "film_epg_con_imdb": "517/597",
+  "film_spagna_con_imdb": "90/120",
+  "doc_con_imdb": "31/184",
+  "film_doppio_audio": "247/717",
+  "doc_doppio_audio": "125/184",
+  "film_titolo_it_ufficiale(non it)": "258/472",
+  "titoli_de_fr_es_in_italiano": "253/398",
+  "titoli_de_fr_es_traduzione_automatica": "108/398",
+  "descrizioni_non_italiane_tradotte": "285/629",
+  "descrizioni_uk_tradotte": "109/244"
  },
  "traduzioni": {
-  "nuove": 8,
-  "rimandate": 566,
+  "nuove": 20,
+  "rimandate": 453,
   "errore": "es: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trust",
-  "in_cache": 15137
+  "in_cache": 15157
  },
- "epg_ultimo_inizio": "2026-12-31T04:53:00+01:00"
+ "epg_ultimo_inizio": "2027-01-01T04:55:00+01:00"
 }
