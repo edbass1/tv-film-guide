@@ -1,79 +1,78 @@
 {
- "generato": "2026-12-30T00:30+01:00",
- "durata_secondi": 275,
+ "generato": "2026-12-30T07:10+01:00",
+ "durata_secondi": 264,
  "conteggi_per_giorno": [
   {
-   "giorno": "2026-12-29",
-   "film": 234,
-   "documentari": 52,
-   "film_spagna": 25,
-   "film_prima_serata": 44,
-   "doc_prima_serata": 5
-  },
-  {
    "giorno": "2026-12-30",
-   "film": 230,
-   "documentari": 58,
-   "film_spagna": 39,
-   "film_prima_serata": 45,
+   "film": 251,
+   "documentari": 60,
+   "film_spagna": 60,
+   "film_prima_serata": 49,
    "doc_prima_serata": 9
   },
   {
    "giorno": "2026-12-31",
-   "film": 220,
-   "documentari": 37,
-   "film_spagna": 31,
-   "film_prima_serata": 35,
+   "film": 257,
+   "documentari": 39,
+   "film_spagna": 55,
+   "film_prima_serata": 37,
    "doc_prima_serata": 3
   },
   {
    "giorno": "2027-01-01",
-   "film": 43,
-   "documentari": 27,
-   "film_spagna": 2,
-   "film_prima_serata": 8,
+   "film": 268,
+   "documentari": 48,
+   "film_spagna": 55,
+   "film_prima_serata": 54,
    "doc_prima_serata": 2
+  },
+  {
+   "giorno": "2027-01-02",
+   "film": 6,
+   "documentari": 15,
+   "film_spagna": 2,
+   "film_prima_serata": 1,
+   "doc_prima_serata": 0
   }
  ],
  "filtri": {
   "programmi": {
    "canale escluso (blocked_channels)": 0,
-   "totale": 6196,
-   "non film/doc": 4062,
-   "tenuti film": 786,
-   "episodio serie poliziesca": 5,
-   "bambini": 774,
-   "tenuti doc": 195,
-   "doc troppo breve": 81,
-   "titolo escluso (blocked_title_keywords)": 9,
-   "doc natura/lifestyle (descrizione)": 22,
+   "totale": 5958,
+   "non film/doc": 3796,
+   "tenuti film": 845,
+   "bambini": 792,
+   "tenuti doc": 184,
+   "doc troppo breve": 72,
+   "titolo escluso (blocked_title_keywords)": 3,
+   "episodio serie poliziesca": 3,
+   "doc parola esclusa": 48,
    "doc categoria esclusa": 26,
-   "doc parola esclusa": 42,
-   "erotici": 1,
-   "film troppo breve": 179,
-   "doc reality (IMDb)": 11,
-   "bambini (IMDb)": 2,
-   "doc Mediaset (non Focus)": 1
+   "doc natura/lifestyle (descrizione)": 20,
+   "film troppo breve": 158,
+   "doc reality (IMDb)": 8,
+   "doc Mediaset (non Focus)": 1,
+   "bambini (IMDb)": 2
   }
  },
  "copertura": {
-  "film_con_imdb": "611/727",
-  "film_epg_con_imdb": "534/630",
-  "film_spagna_con_imdb": "77/97",
-  "doc_con_imdb": "33/174",
-  "film_doppio_audio": "259/727",
-  "doc_doppio_audio": "118/174",
-  "film_titolo_it_ufficiale(non it)": "265/482",
-  "titoli_de_fr_es_in_italiano": "242/379",
-  "titoli_de_fr_es_traduzione_automatica": "103/379",
-  "descrizioni_non_italiane_tradotte": "274/629",
-  "descrizioni_uk_tradotte": "108/258"
+  "film_con_imdb": "658/782",
+  "film_epg_con_imdb": "525/610",
+  "film_spagna_con_imdb": "133/172",
+  "doc_con_imdb": "33/162",
+  "film_doppio_audio": "240/782",
+  "doc_doppio_audio": "97/162",
+  "film_titolo_it_ufficiale(non it)": "291/525",
+  "titoli_de_fr_es_in_italiano": "269/405",
+  "titoli_de_fr_es_traduzione_automatica": "105/405",
+  "descrizioni_non_italiane_tradotte": "294/659",
+  "descrizioni_uk_tradotte": "104/260"
  },
  "traduzioni": {
-  "nuove": 3,
-  "rimandate": 456,
+  "nuove": 23,
+  "rimandate": 480,
   "errore": "es: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trust",
-  "in_cache": 15194
+  "in_cache": 15217
  },
- "epg_ultimo_inizio": "2027-01-02T04:47:00+01:00"
+ "epg_ultimo_inizio": "2027-01-03T04:57:00+01:00"
 }
