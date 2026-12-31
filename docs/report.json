@@ -1,12 +1,12 @@
 {
- "generato": "2026-12-31T07:09+01:00",
- "durata_secondi": 173,
+ "generato": "2026-12-31T15:24+01:00",
+ "durata_secondi": 241,
  "conteggi_per_giorno": [
   {
    "giorno": "2026-12-31",
-   "film": 257,
+   "film": 249,
    "documentari": 39,
-   "film_spagna": 59,
+   "film_spagna": 51,
    "film_prima_serata": 37,
    "doc_prima_serata": 3
   },
@@ -30,11 +30,11 @@
  "filtri": {
   "programmi": {
    "canale escluso (blocked_channels)": 0,
-   "totale": 5684,
+   "totale": 5671,
    "non film/doc": 3659,
-   "bambini": 642,
+   "bambini": 637,
    "tenuti doc": 183,
-   "tenuti film": 877,
+   "tenuti film": 869,
    "doc troppo breve": 61,
    "titolo escluso (blocked_title_keywords)": 6,
    "doc parola esclusa": 41,
@@ -48,21 +48,21 @@
   }
  },
  "copertura": {
-  "film_con_imdb": "682/812",
+  "film_con_imdb": "676/804",
   "film_epg_con_imdb": "521/601",
-  "film_spagna_con_imdb": "161/211",
+  "film_spagna_con_imdb": "155/203",
   "doc_con_imdb": "27/154",
-  "film_doppio_audio": "226/812",
+  "film_doppio_audio": "225/804",
   "doc_doppio_audio": "92/154",
-  "film_titolo_it_ufficiale(non it)": "296/550",
-  "titoli_de_fr_es_in_italiano": "253/414",
-  "titoli_de_fr_es_traduzione_automatica": "87/414",
-  "descrizioni_non_italiane_tradotte": "286/670",
+  "film_titolo_it_ufficiale(non it)": "292/542",
+  "titoli_de_fr_es_in_italiano": "248/406",
+  "titoli_de_fr_es_traduzione_automatica": "86/406",
+  "descrizioni_non_italiane_tradotte": "284/662",
   "descrizioni_uk_tradotte": "113/261"
  },
  "traduzioni": {
-  "nuove": 3,
-  "rimandate": 508,
+  "nuove": 0,
+  "rimandate": 499,
   "errore": "es: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trust",
   "in_cache": 15224
  },
