@@ -1,12 +1,12 @@
 {
- "generato": "2027-01-02T06:59+01:00",
- "durata_secondi": 340,
+ "generato": "2027-01-02T14:33+01:00",
+ "durata_secondi": 144,
  "conteggi_per_giorno": [
   {
    "giorno": "2027-01-02",
-   "film": 289,
+   "film": 281,
    "documentari": 75,
-   "film_spagna": 94,
+   "film_spagna": 86,
    "film_prima_serata": 58,
    "doc_prima_serata": 7
   },
@@ -33,11 +33,11 @@
   },
   "programmi": {
    "canale escluso (blocked_channels)": 0,
-   "totale": 5859,
+   "totale": 5849,
    "non film/doc": 3791,
-   "bambini": 581,
+   "bambini": 579,
    "doc troppo breve": 107,
-   "tenuti film": 846,
+   "tenuti film": 838,
    "tenuti doc": 238,
    "titolo escluso (blocked_title_keywords)": 10,
    "episodio serie poliziesca": 12,
@@ -51,21 +51,21 @@
   }
  },
  "copertura": {
-  "film_con_imdb": "664/783",
+  "film_con_imdb": "656/775",
   "film_epg_con_imdb": "452/533",
-  "film_spagna_con_imdb": "212/250",
+  "film_spagna_con_imdb": "204/242",
   "doc_con_imdb": "23/201",
-  "film_doppio_audio": "218/783",
+  "film_doppio_audio": "218/775",
   "doc_doppio_audio": "118/201",
-  "film_titolo_it_ufficiale(non it)": "271/543",
-  "titoli_de_fr_es_in_italiano": "272/471",
-  "titoli_de_fr_es_traduzione_automatica": "108/471",
-  "descrizioni_non_italiane_tradotte": "287/704",
+  "film_titolo_it_ufficiale(non it)": "264/535",
+  "titoli_de_fr_es_in_italiano": "265/463",
+  "titoli_de_fr_es_traduzione_automatica": "108/463",
+  "descrizioni_non_italiane_tradotte": "283/696",
   "descrizioni_uk_tradotte": "101/236"
  },
  "traduzioni": {
-  "nuove": 37,
-  "rimandate": 568,
+  "nuove": 0,
+  "rimandate": 564,
   "errore": "es: UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trust",
   "in_cache": 15297
  },
